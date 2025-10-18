@@ -1,20 +1,20 @@
 ### Hi there! 😉
 
-I'm Tiago and i'm 35 years old.  
-I live in São Paulo - Brazil.  
-- 💕 Father of two beautiful daughters and husband of the most amazing woman God coud ever give me!    
-- 🎸 Moved my music, specially Gospel Rock! its like fuel to my soul \*-\*  
+I'm Tiago, and I'm 35 years old.  
+I live in São Paulo, Brazil.  
+- 💕 Father of two beautiful daughters and husband of the most amazing woman God could ever give me!    
+- 🎸 Moved my music, especially Gospel Rock! It's like fuel to my soul \*-\*  
 - ⚫ Full-stack developer (Node JS / .Net + React JS + Typescript) 
-- 🟢 I'm a very fast learner (by choice and curiosity) and i think i can handle anything throuwn at me!  
-(and belive me, i've faced some cruel situations along my carrear! haha)
-- 🤝 I'm also very fond of teamwork (In my oppinion its always better and faster to help and get helped! Plus it make it easier to learn new stuff)
+- 🟢 I'm a swift learner (by choice and curiosity), and I think I can handle anything thrown at me!  
+(and believe me, I've faced some cruel situations along my career! haha)
+- 🤝 I'm also very fond of teamwork (In my opinion, it's always better and faster to help and get helped! Plus, it makes it easier to learn new stuff)
 
 
   
   
   
 
-## Below you can find the Languages and Tools i'm currently familiar with.
+## Below you can find the Languages and tools I'm currently familiar with.
 
 ![Debian](https://img.shields.io/badge/Debian-D70A53?style=for-the-badge&logo=debian&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
