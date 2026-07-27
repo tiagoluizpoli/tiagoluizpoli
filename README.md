@@ -79,6 +79,7 @@ I live in São Paulo, Brazil.
    
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tiagoluizpoli&layout=compact)](https://github.com/anuraghazra/github-readme-stats)  
 [![Tiago's GitHub stats](https://github-stats-extended.vercel.app/api?username=tiagoluizpoli)](https://github.com/stats-organization/github-stats-extended)
+[![Tiago's GitHub stats](https://github-readme-stats.vercel.app/api?username=tiagoluizpoli)](https://github.com/stats-organization/github-stats-extended)
 
 ## You can reach me through the following channels
 [![gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white "Gmail")](mailto:tiagoluizpoli@gmail.com)
