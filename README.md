@@ -8,7 +8,10 @@ I build web products from the first idea to production, mostly with Node.js, Typ
 
 **Church** (temporary name) · my own product, in development
 
-Churches run on volunteers, and someone has to work out who serves, when, and who covers when plans change. In Church, volunteers say when they're available, leaders build the schedule from those answers, and swap requests are handled in the same place.
+One place for a church to run its day-to-day work, built one module at a time.
+
+- **First module:** volunteer scheduling. Volunteers say when they're available, leaders build the schedule from those answers, and swap requests are handled in the same place.
+- **Next:** check-in for the kids' ministry.
 
 I do all of it: product decisions, interface, backend, database and deployment. The next big step is its first release.
 
